@@ -5,7 +5,7 @@ import os
 # AYARLAR
 # ===========================
 
-STREAM_URL = "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8"
+STREAM_URL = "xxx"
 
 OUTPUT_DIR = "KAYITLAR"        # Segmentlerin kaydedileceği klasör
 SEGMENT_DURATION = 60          # saniye cinsinden segment uzunluğu
